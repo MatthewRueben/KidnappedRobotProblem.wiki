@@ -1,1 +1,3 @@
-Welcome to the KidnappedRobotProblem wiki!
+Welcome! 
+
+[[Development Plan]]
